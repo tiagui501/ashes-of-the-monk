@@ -4,8 +4,6 @@ A 2D action platformer made with Godot 4 and C#.
 
 A melancholic, philosophical adventure about a monk who fights with a bow, a golden scepter and earth magic.
 
-![Screenshot](media/screenshot.png)
-
 > This is a showcase repository. The source code is private. Playable builds will be published in [Releases](../../releases).
 
 ## Features
